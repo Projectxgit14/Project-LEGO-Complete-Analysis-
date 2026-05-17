@@ -20,3 +20,7 @@ Instead of treating LEGO sets as toys, this project treats the entire Rebrickabl
 ## 📂 Codebase Inventory
 * `LEGO_Data_Analysis.sql` — Optimized relational database scripts, view creation logic, and analytical window queries.
 * `LEGO Data Analysis - Answered.ipynb` — Production-ready Jupyter notebook containing the full data workflow from ingestion to final aggregation.
+
+* ## Thumbnail
+<img width="1408" height="768" alt="Project LEGO" src="https://github.com/user-attachments/assets/cbd50cb1-05d0-44fc-a6c1-fa87b15b284d" />
+
